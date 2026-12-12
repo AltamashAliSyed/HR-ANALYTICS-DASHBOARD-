@@ -53,11 +53,6 @@ Total Salary Cost| ~1.229 Billion
 - Explored employee tenure and demographic trends.
 - Used interactive filters to perform focused HR analysis.
 
-📷 Dashboard Preview
-
-Add your dashboard screenshot here:
-
-"![HR Analytics Dashboard](dashboard.png)"
 
 💡 Skills Demonstrated
 
